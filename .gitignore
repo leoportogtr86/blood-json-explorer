@@ -1,0 +1,13 @@
+.blood/
+*.exe
+*.dll
+*.pdb
+*.lib
+*.exp
+*.o
+*.obj
+/blood_json_explorer
+.toolchain/
+build/
+.DS_Store
+*.json.local

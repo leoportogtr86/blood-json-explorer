@@ -1,0 +1,5 @@
+Package {
+    name: "json_explorer_core"
+    version: "0.1.0"
+    caps: [.Fs]
+}
